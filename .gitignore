@@ -1,0 +1,23 @@
+
+# Dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Git and system files
+.git/
+.DS_Store
+Thumbs.db
+
+# Local database backups
+*.sql
+*.sql.zip
+
+# Logs
+*.log
+
+# Database connection file
+admin/includes/db.php

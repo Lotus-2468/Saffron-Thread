@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#5C3D2E"/>
+  <!-- Thread curves -->
+  <path d="M 20 48 Q 32 10 44 48" stroke="#E8A020" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 24 48 Q 32 16 40 48" stroke="#F5C842" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <!-- Needle -->
+  <line x1="32" y1="8" x2="32" y2="52" stroke="#F5EDE8" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="32" cy="13" rx="2.5" ry="4" fill="none" stroke="#F5EDE8" stroke-width="1.5"/>
+</svg>
